@@ -1,8 +1,8 @@
 ### Navigation
-* [[Home]]
+* [[Foundations]]
 * [[Features]]
-* [[Nostr]]
+* [[Operations]]
 
 ---
 ### Resources
-* [API Documentation](https://api.example.com)
+* [Technical Documentation](https://api.example.com)
