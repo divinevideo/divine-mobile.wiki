@@ -9,5 +9,5 @@
     <li>[[Feature 3]]</li>
   </ul>
   </details>
-  * [[Operations]]  
-  * [[Technical Documentation]]
+ * [[Operations]]  
+ * [[Technical Documentation]]
