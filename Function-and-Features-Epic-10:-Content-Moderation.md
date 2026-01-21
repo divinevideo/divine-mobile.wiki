@@ -3,22 +3,29 @@
 Status: 🟢 Live / 🟡 In Progress / 🔴 Blocked
 Links: [Figma File 🔗] | [[Github Epic](https://github.com/divinevideo/divine-mobile/issues/604)]
 
-# 1. User-Initiated Reporting Flow
-This flow covers how a standard user identifies and reports content that violates community standards.
+| User Flow | User Story | Github ticket|
+| :--- | :---: | ---: |
+| User-Initiated Reporting Flow - Reporting Content| As a user, I want to report a video that violates community standards so that it can be reviewed and the platform remains safe. | [584](https://github.com/orgs/divinevideo/projects/2/views/10?pane=issue&itemId=3716973773&issue=divinevideo%7Cdivine-mobile%7C584) |
+| User-Initiated Reporting Flow - Report Reasons | As a user, I want to select from a list of predefined reasons (compliant with Apple and Google store policies) when reporting a video so that my report is properly categorized for moderators. | [499](https://github.com/orgs/divinevideo/projects/2/views/10?pane=issue&itemId=3716973773&issue=divinevideo%7Cdivine-mobile%7C499)|
+| User-Initiated Reporting Flow - Reporting Confirmation| As a user, I want to receive a confirmation message after submitting a report so that I know my action was successful. | TBC |
+| User-Initiated Reporting Flow - Safety Actions | As a user, I want the option to report content directly from the video interface or share menu to minimize friction in maintaining safety. | TBC|
 
-User Stories:
+_# 1. User-Initiated Reporting Flow_
+_This flow covers how a standard user identifies and reports content that violates community standards._
 
-
-Reporting Content (#584): As a user, I want to report a video that violates community standards so that it can be reviewed and the platform remains safe.
-
-
-Report Reasons (#499): As a user, I want to select from a list of predefined reasons (compliant with Apple and Google store policies) when reporting a video so that my report is properly categorized for moderators.
-
-
-Report Confirmation: As a user, I want to receive a confirmation message after submitting a report so that I know my action was successful.
+_User Stories:_
 
 
-In-App Safety Actions: As a user, I want the option to report content directly from the video interface or share menu to minimize friction in maintaining safety.
+_Reporting Content (#584): As a user, I want to report a video that violates community standards so that it can be reviewed and the platform remains safe._
+
+
+_Report Reasons (#499): As a user, I want to select from a list of predefined reasons (compliant with Apple and Google store policies) when reporting a video so that my report is properly categorized for moderators._
+
+
+_Report Confirmation: As a user, I want to receive a confirmation message after submitting a report so that I know my action was successful._
+
+
+_In-App Safety Actions: As a user, I want the option to report content directly from the video interface or share menu to minimize friction in maintaining safety._
 
 # 2. User Safety & Relationship Management Flow
 This flow allows users to control their own experience by hiding content or users they find objectionable.
