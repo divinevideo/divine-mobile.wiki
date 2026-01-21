@@ -1,0 +1,3 @@
+This section defines the "Core DNA" of the project. It outlines the non-negotiable principles and the technical bedrock that makes diVine unique compared to centralized platforms.
+
+What to include: The Product Vision and North Star Metric; an overview of the Nostr Protocol integration (NIPs); the Identity Model (how KeyCast and pubkeys work); and the Brand Guidelines (the "Vine-style" creative aesthetic and 6.3-second constraint).
