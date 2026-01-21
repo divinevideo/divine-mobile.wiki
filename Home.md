@@ -1,9 +1,8 @@
 ### Navigation
 * [[Home]]
 * [[Features]]
-* [[Installation Guide]]
+* [[Nostr]]
 
 ---
 ### Resources
 * [API Documentation](https://api.example.com)
-* [Support Forum](https://support.example.com)
