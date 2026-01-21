@@ -1,7 +1,7 @@
-### Content Moderation is a critical launch requirement focused on maintaining community standards through automated detection, user-initiated reporting, and a centralized admin management system.
+**Content Moderation** is a critical launch requirement focused on maintaining community standards through automated detection, user-initiated reporting, and a centralized admin management system.
 
 Status: 🟢 Live / 🟡 In Progress / 🔴 Blocked
-Links: [Figma File 🔗] | [GitHub Epic 🔗]
+Links: [Figma File 🔗] | [[Github Epic](https://github.com/divinevideo/divine-mobile/issues/604)]
 
 # 1. User-Initiated Reporting Flow
 This flow covers how a standard user identifies and reports content that violates community standards.
