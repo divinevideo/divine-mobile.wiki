@@ -1,8 +1,9 @@
 # Welcome to the divine-mobile wiki
 
-  Foundations
-  Features
-  Features: 1
-  Features: 2
-  Operations
-  Technical Documentation
+* **Project Navigation** * [[Foundations]]  
+  * [[Features]]
+    * [[Feature 1]]
+    * [[Feature 2]]
+    * [[Feature 3]]
+  * [[Operations]]  
+  * [[Technical Documentation]]
