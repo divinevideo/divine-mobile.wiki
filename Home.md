@@ -1,8 +1,4 @@
 # Welcome to the divine-mobile wiki
 
-/* logo */
-
-position: relative;
-width: 920px;
-height: 235px;
-
+[
+](https://www.figma.com/design/rp1DsDEUuCaicW0lk6I2aZ/UI-Design?node-id=2234-71749&t=TgDJlBAM9lX76Hx4-4)
