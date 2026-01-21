@@ -1,7 +1,8 @@
 # Welcome to the divine-mobile wiki
 
 * **Project Navigation** 
- * [[Foundations]]  
+
+* [[Foundations]]  
   <details>
   <summary><b>Features</b> (click to expand)</summary>
   <ul>
@@ -10,5 +11,6 @@
     <li>[[Feature 3]]</li>
   </ul>
   </details>
+
  * [[Operations]]  
  * [[Technical Documentation]]
