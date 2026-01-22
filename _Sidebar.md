@@ -3,8 +3,12 @@
 * **Project Navigation** 
 
 * [[Foundations]]  
-  <details>
-  <summary><b>Features</b> (click to expand)</summary>
+ <summary><b>Product Foundations</b> (click to expand)</summary>
+  <ul>
+    <li>[[North Star]]</li>
+    <li>[[Product Vision]]</li>
+
+<summary><b>Features</b> (click to expand)</summary>
   <ul>
     <li>[[10. Content Moderation]]</li>
     <li>[[Feature 2]]</li>
