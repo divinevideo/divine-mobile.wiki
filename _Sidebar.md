@@ -12,7 +12,7 @@
   <ul>
     <li>[[10. Content Moderation]]</li>
     <li>[[2. Offline & Sync]]</li>
-    <li>[[Feature 3]]</li>
+    <li>[[6. Profile Management]]</li>
     <li>[[Function 'v' Features]]</li>
   </ul>
   </details>
